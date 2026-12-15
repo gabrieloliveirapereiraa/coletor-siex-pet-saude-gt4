@@ -7,7 +7,6 @@ from coletor_siex import (
 )
 
 df_base = carregar_registros_existentes(
-    CONFIG["arquivo_base"],
     CONFIG["aba_triagem"],
     CONFIG["linha_cabecalho_base"],
 )
@@ -15,7 +14,6 @@ print("Total na base:", len(df_base))
 print("Colunas da base:", list(df_base.columns))
 
 termos = carregar_palavras_chave(
-    CONFIG["arquivo_base"],
     linha_cabecalho=CONFIG["linha_cabecalho_base"],
 )
 print("Termos pendentes carregados:", termos)
